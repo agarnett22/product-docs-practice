@@ -11,7 +11,7 @@ export default defineConfig({
       sidebar: [
         { label: 'Home', slug: '' },
         { label: 'Onboarding', slug: 'onboarding' },
-        { label: 'Contributing Guide', slug: 'contrib-guide'},
+        { label: 'Contributing Guide', slug: 'contributing-guide'},
         { label: 'Delivery Problems', slug: 'delivery-problems' },
         { label: 'FAQs', slug: 'faqs' },
         { label: 'Product Decisions', slug: 'product-decisions' },
