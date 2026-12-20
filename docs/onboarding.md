@@ -1,4 +1,4 @@
-# Set up your account and track deliveries
+# Getting started with deliveries
 ## Here's how to create an account.
 
 - Exmaple
@@ -13,5 +13,4 @@
 
 ## Need help?
 
-This product delivers parcels to the moon.
-No it doesnt really
+- Panic :-)
