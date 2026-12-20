@@ -15,35 +15,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  publish:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v7
+
+      - name: Build and upload Starlight site
+        uses: withastro/action@v6
+        with:
+          path: starlight-preview
+          node-version: 24
+
+  deploy:
+    needs: build
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
     steps:
-      - name: Download repository
-        uses: actions/checkout@v4
-
-      - name: Set up .NET
-        uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: "10.0.x"
-
-      - name: Install DocFX
-        run: dotnet tool install --global docfx --version 2.82.0
-
-      - name: Build documentation
-        run: docfx docfx.json
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-
       - name: Publish website
         id: deployment
         uses: actions/deploy-pages@v4
