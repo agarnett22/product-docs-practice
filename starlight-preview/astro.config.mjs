@@ -16,7 +16,8 @@ export default defineConfig({
         { label: 'FAQs', slug: 'faqs' },
         { label: 'Product Decisions', slug: 'product-decisions' },
         { label: 'Release notes', slug: 'release-notes' },
-        { label: 'Track a Parcel', slug: 'track-parcel' }
+        { label: 'Track a Parcel', slug: 'track-parcel' },
+        { label: 'Markdown guide', slug: 'markdown-guide' }
       ],
     }),
   ],
