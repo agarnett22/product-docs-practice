@@ -5,8 +5,12 @@
 
 ## Here is out to add a delivery address
 
-- Exmaple
+- Changes
 
 ## Here's how to track your first parcel
 
 - Example
+
+## Need help?
+
+- Panic :-)
