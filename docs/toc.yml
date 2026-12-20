@@ -2,3 +2,15 @@
   href: index.md
 - name: Onboarding
   href: onboarding.md
+- name: Contributing Guide
+  href: contributing-guide.md
+- name: Delivery Problems
+  href: delivery-problems.md
+- name: FAQs
+  href: faqs.md
+- name: Product Decisions
+  href: product-decisions.md
+- name: Release notes
+  href: release-notes.md
+- name: Track a Parcel
+  href: track-a-parcel.md
