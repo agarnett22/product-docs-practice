@@ -11,6 +11,12 @@ export default defineConfig({
       sidebar: [
         { label: 'Home', slug: '' },
         { label: 'Onboarding', slug: 'onboarding' },
+        { label: 'Contributing Guide', slug: 'contrib-guide'},
+        { label: 'Delivery Problems', slug: 'delivery-problems' },
+        { label: 'FAQs', slug: 'faqs' },
+        { label: 'Product Decisions', slug: 'product-decisions' },
+        { label: 'Release notes', slug: 'release-notes' },
+        { label: 'Track a Parcel', slug: 'track-a-parcel' }
       ],
     }),
   ],
