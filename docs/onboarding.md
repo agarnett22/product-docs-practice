@@ -1,4 +1,4 @@
-# Onboarding
+# Getting started with deliveries
 ## Here's how to create an account.
 
 - Exmaple
